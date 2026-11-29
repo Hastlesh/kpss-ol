@@ -1,0 +1,119 @@
+{"id": "tr", "ad": "Türkçe", "bolum": "gy", "konular": [
+{"id": "tr-ses", "ad": "Ses Bilgisi",
+ "hap": [
+  {"b": "Ünlü uyumları", "m": "• **Büyük ünlü uyumu**: ilk hece kalınsa diğerleri kalın (a, ı, o, u), inceyse ince (e, i, ö, ü). Ör. **kitaplık** (uymaz), **çocuklar** (uyar).\n• **Küçük ünlü uyumu**: düzlerden sonra düz (a, e, ı, i); yuvarlaklardan sonra düz-geniş (a, e) ya da dar-yuvarlak (u, ü).\n• Uyumlar **Türkçe kökenli** sözcüklerde aranır; **-ken, -ki, -yor, -leyin, -mtırak, -daş** ekleri uyuma girmez."},
+  {"b": "Ünsüz olayları", "m": "• **Ünsüz benzeşmesi (sertleşme)**: sert ünsüzle (f, s, t, k, ç, ş, h, p) biten sözcüğe c, d, g ile başlayan ek gelince sertleşir: kitap**ç**ı, ağaç**t**an.\n• **Ünsüz yumuşaması**: p, ç, t, k ünlüyle başlayan ek alınca b, c, d, ğ/g olur: kita**b**ı, ağa**c**ı.\n• Tek heceli sözcüklerde genellikle yumuşama olmaz: top-u, süt-ü (istisna: uç-ucu, kap-kabı)."},
+  {"b": "Ünlü olayları", "m": "• **Ünlü düşmesi**: ikinci hecesinde dar ünlü bulunan bazı sözcükler ünlüyle başlayan ek alınca bu ünlü düşer: ağız → ağzı, burun → burnu, oğul → oğlu.\n• Birleşik sözcüklerde de görülür: **cuma ertesi → cumartesi**, **ne için → niçin**.\n• **Ünlü daralması**: -yor ekinden önce a/e daralır: bekle → bekl**i**yor, ara → ar**ı**yor, de → **diyor**."},
+  {"b": "Ses düşmesi ve kaynaşma", "m": "• **Ünsüz düşmesi**: küçük → küçü**cük**, ufak → ufa**cık**.\n• **Kaynaştırma ünsüzleri**: **y, ş, s, n** — iki ünlü arasına girer: kapı-**y**-a, iki-**ş**-er, oda-**s**-ı, araba-**n**-ın.\n• **Ulama**: ünsüzle biten sözcüğün ünlüyle başlayan sözcüğe bağlanarak okunması (okumada)."}
+ ],
+ "kart": [
+  {"o": "Kaynaştırma ünsüzleri?", "a": "**y, ş, s, n**"},
+  {"o": "\"Ağzı\" sözcüğündeki ses olayı?", "a": "**Ünlü düşmesi** (ağız → ağzı)"},
+  {"o": "\"Kitapçı\" sözcüğündeki ses olayı?", "a": "**Ünsüz benzeşmesi (sertleşme)**"},
+  {"o": "\"Kitabı\" sözcüğündeki ses olayı?", "a": "**Ünsüz yumuşaması** (p → b)"},
+  {"o": "\"Bekliyor\" sözcüğündeki ses olayı?", "a": "**Ünlü daralması** (e → i)"},
+  {"o": "Büyük ünlü uyumuna girmeyen eklere örnek?", "a": "**-ken, -ki, -yor, -leyin, -mtırak, -daş**"},
+  {"o": "\"Küçücük\" sözcüğündeki ses olayı?", "a": "**Ünsüz düşmesi** (küçük + cük → k düşer)"}
+ ]},
+{"id": "tr-yazim", "ad": "Yazım Kuralları",
+ "hap": [
+  {"b": "\"de/da\" ve \"ki\"", "m": "• **Bağlaç olan de/da** ayrı yazılır, kendinden önceki sözcüğe uyar: Sen **de** gel. Çıkarılınca anlam bozulmaz.\n• **Bulunma eki -de/-da** bitişik yazılır: Evde, okulda; sertleşebilir: kitapta.\n• **Bağlaç ki** ayrı: Duydum **ki**... İlgi zamiri/sıfat **-ki** bitişik: benimki, yarınki.\n• **ki** bağlacı bitişik kalıplaşmışlar: **belki, çünkü, sanki, oysaki, mademki, halbuki, meğerki, illaki**."},
+  {"b": "\"mi\" soru eki ve birleşik sözcükler", "m": "• **mi** soru eki her zaman **ayrı** yazılır, kendinden sonraki eklere bitişir: Geldin **mi**? Gelecek **misin**?\n• Anlam kayması olan birleşik sözcükler bitişik: **hanımeli, aslanağzı, kuşburnu, ayakkabı**.\n• Yardımcı eylemle ses olayı olursa bitişik: **affetmek, hissetmek, kaybolmak**; olmazsa ayrı: **yardım etmek, kayıt olmak**."},
+  {"b": "Büyük harflerin yazımı", "m": "• Cümle başı, özel adlar, kurum adları, unvanlar (**Dr. Ayşe Hanım**).\n• Özel ada getirilen ekler **kesme işaretiyle** ayrılır: **Ankara'ya**, **Türkiye'nin**.\n• **Kurum, kuruluş adlarına gelen ekler kesmeyle ayrılmaz**: Türk Dil Kurumuna, Millî Eğitim Bakanlığından.\n• Gün ve ay adları **belirli bir tarih bildiriyorsa** büyük: **29 Ekim 1923 Pazartesi**."},
+  {"b": "Sayıların yazımı", "m": "• Sayılar **ayrı** yazılır: **on beş**, **yüz yirmi üç**.\n• Para işlemlerinde (çek, senet) bitişik yazılabilir.\n• Sıra sayıları: **5.** veya **5'inci** (ikisi birlikte kullanılmaz: \"5.'inci\" yanlıştır).\n• Üleştirme: **beşer**, **ikişer**."}
+ ],
+ "kart": [
+  {"o": "Bağlaç olan \"de\" nasıl yazılır?", "a": "**Ayrı**: Sen de gel."},
+  {"o": "\"mi\" soru eki nasıl yazılır?", "a": "**Her zaman ayrı**, sonraki eklere bitişik: geliyor musun"},
+  {"o": "Kurum adlarına gelen ekler kesmeyle ayrılır mı?", "a": "**Hayır**: Türk Dil Kurumuna"},
+  {"o": "Bitişik yazılan ki'lere örnek?", "a": "**belki, çünkü, sanki, oysaki, mademki, halbuki**"},
+  {"o": "\"hissetmek\" neden bitişik?", "a": "Yardımcı eylemle birleşince **ses olayı** (ikizleşme) olduğu için"},
+  {"o": "\"Yardım etmek\" nasıl yazılır?", "a": "**Ayrı** — ses olayı yok"}
+ ]},
+{"id": "tr-nokta", "ad": "Noktalama İşaretleri",
+ "hap": [
+  {"b": "Virgül ve noktalı virgül", "m": "• **Virgül**: eş görevli sözcükleri ayırır; uzun cümlede öznenin ardından; sıralı cümleleri ayırır; hitaplardan sonra.\n• **Noktalı virgül**: ögeleri arasında virgül bulunan sıralı cümleleri ayırır; **virgülle ayrılmış tür ve takımları** birbirinden ayırır: Erkek çocuklara Ali, Veli; kız çocuklara Ayşe, Fatma adları verildi."},
+  {"b": "İki nokta ve üç nokta", "m": "• **İki nokta (:)**: açıklama ve örnek verilecek cümleden sonra; karşılıklı konuşmalarda konuşanın adından sonra.\n• **Üç nokta (...)**: tamamlanmamış cümle; söylenmek istenmeyen sözler; alıntıda atlanan bölüm (...)."},
+  {"b": "Diğer işaretler", "m": "• **Kesme (')**: özel adlara gelen ekleri ayırır; kısaltmalara gelen ekler: **TBMM'ye**.\n• **Kısa çizgi (-)**: satır sonunda bölünen sözcükler; **ara sözler** iki çizgi arasında da verilebilir; \"-den -e kadar\" anlamında: 1919-1923.\n• **Tırnak (\" \")**: başkasının sözü aynen aktarılırken.\n• **Soru işareti**: bilinmeyen tarih ve bilgi için ayraç içinde: (?)"}
+ ],
+ "kart": [
+  {"o": "Virgülle ayrılmış takımları ayıran işaret?", "a": "**Noktalı virgül (;)**"},
+  {"o": "Açıklama yapılacak cümleden sonra konan işaret?", "a": "**İki nokta (:)**"},
+  {"o": "Tamamlanmamış cümlenin sonuna?", "a": "**Üç nokta (...)**"},
+  {"o": "\"1919-1923\" yazımındaki işaret?", "a": "**Kısa çizgi** (-den -e kadar)"},
+  {"o": "Başkasının sözü aynen aktarılırken?", "a": "**Tırnak işareti**"}
+ ]},
+{"id": "tr-sozcuk", "ad": "Sözcükte Anlam",
+ "hap": [
+  {"b": "Gerçek, yan ve mecaz anlam", "m": "• **Gerçek (temel) anlam**: akla ilk gelen anlam — keskin bıçak.\n• **Yan anlam**: temel anlamla ilgisi süren yeni anlam — masanın **ayağı**.\n• **Mecaz anlam**: temel anlamdan tamamen uzaklaşma — **keskin** zekâ, **ağır** söz."},
+  {"b": "Anlam ilişkileri", "m": "• **Eş anlamlı**: kara-siyah, ak-beyaz, okul-mektep.\n• **Zıt anlamlı**: uzun-kısa (olumsuzu zıtlık değildir: gel-gelme).\n• **Eş sesli (sesteş)**: yazılışı aynı, anlamı farklı — **yüz** (çehre / 100 / yüzmek).\n• **Yansıma**: doğadaki sesleri taklit — şırıl, horul, çatırtı."},
+  {"b": "Deyim, atasözü, terim", "m": "• **Deyim**: genellikle mecazlı, kalıplaşmış söz grubu — **etekleri zil çalmak** (çok sevinmek).\n• **Atasözü**: öğüt veren, yargı bildiren kalıp söz — **Damlaya damlaya göl olur.**\n• **Terim**: bir bilim, sanat ya da meslek alanına ait kavram — üçgen, özne, dekor."},
+  {"b": "Somut-soyut, genel-özel", "m": "• **Somut**: beş duyuyla algılanan — rüzgâr, koku.\n• **Soyut**: duyularla algılanamayan — sevgi, korku, akıl.\n• **Genel-özel**: \"ağaç\" genel, \"çınar\" özel anlamlı."}
+ ],
+ "kart": [
+  {"o": "\"Keskin zekâ\" — keskin hangi anlamda?", "a": "**Mecaz** anlam"},
+  {"o": "\"Masanın ayağı\" — ayak hangi anlamda?", "a": "**Yan** anlam"},
+  {"o": "\"Etekleri zil çalmak\" ne demek?", "a": "**Çok sevinmek** (deyim)"},
+  {"o": "\"Şırıl şırıl\" ne tür sözcük?", "a": "**Yansıma** sözcük"},
+  {"o": "Atasözü ile deyim arasındaki temel fark?", "a": "Atasözü **yargı/öğüt** bildirir, deyim çoğunlukla bildirmez"},
+  {"o": "\"Rüzgâr\" somut mu soyut mu?", "a": "**Somut** (dokunma duyusuyla algılanır)"}
+ ]},
+{"id": "tr-cumle", "ad": "Cümlede Anlam",
+ "hap": [
+  {"b": "Anlam ilişkileri", "m": "• **Neden-sonuç**: Yağmur yağdığı **için** maç ertelendi.\n• **Amaç-sonuç**: Sınavı kazanmak **için** çalışıyor (eylem henüz gerçekleşmemiş amaç).\n• **Koşul**: Erken gelirsen beklemezsin.\n• **Karşılaştırma**: Bu kitap, ötekinden **daha** sürükleyici."},
+  {"b": "Öznel ve nesnel yargı", "m": "• **Nesnel**: kanıtlanabilir, kişiden kişiye değişmez — Ankara Türkiye'nin başkentidir.\n• **Öznel**: kişisel görüş, beğeni — Ankara'nın akşamları çok huzurludur.\n• **Ön yargı**: denemeden yargıya varma; **tahmin**, **varsayım**, **eleştiri**, **tanım** diğer cümle türleri."}
+ ],
+ "kart": [
+  {"o": "Kanıtlanabilen yargı?", "a": "**Nesnel** yargı"},
+  {"o": "\"Yağmur yağdığı için maç ertelendi.\" anlam ilişkisi?", "a": "**Neden-sonuç**"},
+  {"o": "\"Kazanmak için çalışıyor.\" anlam ilişkisi?", "a": "**Amaç-sonuç**"},
+  {"o": "Denemeden olumsuz yargıya varmak?", "a": "**Ön yargı**"}
+ ]},
+{"id": "tr-paragraf", "ad": "Paragraf",
+ "hap": [
+  {"b": "Ana düşünce ve konu", "m": "• **Konu**: paragrafta neyden söz edildiği.\n• **Ana düşünce**: yazarın okura vermek istediği temel mesaj; genellikle **ilk ya da son cümlede**.\n• Seçeneklerden **en kapsamlı** ve paragrafın tamamını karşılayanı seç; ayrıntıları ana düşünce sanma."},
+  {"b": "Yardımcı düşünce ve yapı", "m": "• **Yardımcı düşünceler**: ana düşünceyi destekleyen ayrıntılar.\n• **Giriş cümlesi** genel bir yargı içerir; \"bu, bunun için, ama, çünkü\" gibi bağlayıcılarla başlamaz.\n• **Akışı bozan cümle**: konudan sapan, öncesi ve sonrasıyla bağı kopan cümle."},
+  {"b": "Anlatım biçimleri", "m": "• **Açıklayıcı**: bilgi verir. **Tartışmacı**: karşıt görüşü çürütür.\n• **Betimleyici**: görüntüyü sözle çizer (sıfatlar, duyular). **Öyküleyici**: olayları zaman sırasıyla anlatır.\n• Düşünceyi geliştirme yolları: **tanımlama, örneklendirme, karşılaştırma, tanık gösterme, sayısal verilerden yararlanma**."}
+ ],
+ "kart": [
+  {"o": "Ana düşünce genellikle nerededir?", "a": "**İlk veya son cümlede**"},
+  {"o": "Ünlü bir kişinin sözünü aktararak düşünceyi destekleme?", "a": "**Tanık gösterme**"},
+  {"o": "Karşıt görüşü çürüterek yazılan anlatım?", "a": "**Tartışmacı** anlatım"},
+  {"o": "Görüntüyü sözle resmeden anlatım?", "a": "**Betimleyici** anlatım"},
+  {"o": "Giriş cümlesi hangi sözcüklerle başlamaz?", "a": "**Bu, bunun için, ama, çünkü** gibi bağlayıcılarla"}
+ ]},
+{"id": "tr-ogeler", "ad": "Cümlenin Ögeleri",
+ "hap": [
+  {"b": "Temel ögeler", "m": "• **Yüklem**: cümlede iş, oluş, hareket bildiren temel öge; önce bulunur.\n• **Özne**: yüklemdeki işi yapan — \"kim, ne\" sorusuyla.\n• **Nesne**: **belirtili** (-ı hâli; \"neyi, kimi\") ya da **belirtisiz** (\"ne\").\n• **Dolaylı tümleç**: -e, -de, -den hâl ekleri — \"nereye, nerede, nereden\"."},
+  {"b": "Zarf tümleci ve sıra", "m": "• **Zarf tümleci**: yüklemin zamanını, durumunu, miktarını, yönünü bildirir — \"ne zaman, nasıl, ne kadar\".\n• Ögeler bulunurken **önce yüklem**, sonra özne, sonra diğerleri.\n• **Ara söz** öge sayılmaz; açıkladığı ögenin içinde değerlendirilir."}
+ ],
+ "kart": [
+  {"o": "Ögeler bulunurken önce hangisi bulunur?", "a": "**Yüklem**"},
+  {"o": "Belirtili nesnenin sorusu?", "a": "**Neyi? Kimi?**"},
+  {"o": "Dolaylı tümleç hangi hâl eklerini alır?", "a": "**-e, -de, -den**"},
+  {"o": "\"Ne zaman? Nasıl?\" sorularının cevabı?", "a": "**Zarf tümleci**"}
+ ]},
+{"id": "tr-anlatim", "ad": "Anlatım Bozuklukları",
+ "hap": [
+  {"b": "Anlamsal bozukluklar", "m": "• **Gereksiz sözcük**: \"Geri **iade** etti\" (iade = geri verme).\n• **Yanlış anlamda sözcük**: \"Maç **sonuç olarak** başladı\" gibi uygunsuz kullanımlar.\n• **Çelişki**: \"**Kesinlikle** gelebilir.\" (kesinlik + olasılık).\n• **Mantık hatası**: \"Okula kadar **koşarak yürüdü**.\""},
+  {"b": "Yapısal bozukluklar", "m": "• **Özne eksikliği**, **yüklem eksikliği**, **nesne eksikliği**: ortak kullanılamayan ögeler.\n• **Özne-yüklem uyumsuzluğu**: insan dışı varlıklar çoğul öznede yüklem genellikle tekil: \"Kuşlar **uçtu**.\"\n• **Çatı uyuşmazlığı**: \"Sorunlar konuşuldu ve **çözdü**\" → \"çözüldü\"."}
+ ],
+ "kart": [
+  {"o": "\"Geri iade etti\" hatası?", "a": "**Gereksiz sözcük** kullanımı"},
+  {"o": "\"Kesinlikle gelebilir\" hatası?", "a": "**Çelişki** (kesinlik ile olasılık)"},
+  {"o": "Ortak kullanılan ögenin uyuşmaması?", "a": "**Ögeler arası uyumsuzluk / eksiklik**"}
+ ]},
+{"id": "tr-turler", "ad": "Sözcük Türleri ve Yapı",
+ "hap": [
+  {"b": "Ad ve sıfat", "m": "• **Ad (isim)**: varlıkları karşılar — özel/cins, somut/soyut, tekil/çoğul/topluluk.\n• **Sıfat**: adın önünde onu niteler ya da belirtir — **güzel** ev (niteleme), **bu** ev, **üç** ev (belirtme).\n• Sıfat adı nitelemezse **adlaşmış sıfat** olur: **Gençler** geldi."},
+  {"b": "Zamir, zarf, edat, bağlaç", "m": "• **Zamir**: adın yerine geçer — ben, bu, kim, hepsi.\n• **Zarf**: eylemi, sıfatı ya da başka zarfı niteler — **hızlı** koştu, **çok** güzel.\n• **Edat (ilgeç)**: tek başına anlamı yok, cümlede görev — gibi, için, kadar, ile.\n• **Bağlaç**: sözcükleri, cümleleri bağlar — ve, ama, fakat, ya da, de."},
+  {"b": "Yapı bakımından sözcükler", "m": "• **Basit**: yapım eki almamış — göz, kitap-lar (çekim eki basitliği bozmaz).\n• **Türemiş**: yapım eki almış — göz**lük**, kitap**çı**.\n• **Birleşik**: en az iki sözcüğün birleşmesi — **hanımeli, ayakkabı**."}
+ ],
+ "kart": [
+  {"o": "\"Gençler geldi\" — gençler ne tür sözcük?", "a": "**Adlaşmış sıfat**"},
+  {"o": "\"Çok güzel\" — çok ne tür sözcük?", "a": "**Zarf** (sıfatı niteler)"},
+  {"o": "\"Gözlük\" yapı bakımından?", "a": "**Türemiş** sözcük"},
+  {"o": "\"Kitaplar\" yapı bakımından?", "a": "**Basit** (çekim eki basitliği bozmaz)"},
+  {"o": "Tek başına anlamı olmayan, görevli sözcük?", "a": "**Edat** (ilgeç): gibi, için, kadar"}
+ ]}
+]}

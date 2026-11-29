@@ -1,0 +1,44 @@
+{"id": "gun", "ad": "Güncel Bilgiler", "bolum": "gk", "konular": [
+{"id": "gun-kurulus", "ad": "Uluslararası Kuruluşlar ve Türkiye",
+ "hap": [
+  {"b": "Türkiye'nin üyelikleri", "m": "• **Birleşmiş Milletler**: kurucu üye (1945).\n• **Avrupa Konseyi**: 1949 (kuruluş yılı, ilk üyelerden).\n• **NATO**: 1952. **OECD**: kurucu üye (1961). **G20**: kurucu üye (1999).\n• **İslam İşbirliği Teşkilatı (İİT)**: kurucu üye (1969).\n• **Türk Devletleri Teşkilatı**: 2009 Nahçıvan Anlaşması ile Türk Keneşi olarak kuruldu, **2021**'de bugünkü adını aldı."},
+  {"b": "Merkezler", "m": "• **BM**: New York. **NATO**: Brüksel. **Avrupa Konseyi**: Strazburg.\n• **Avrupa İnsan Hakları Mahkemesi**: Strazburg.\n• **Uluslararası Adalet Divanı**: Lahey.\n• **Türk Devletleri Teşkilatı** sekreteryası: İstanbul."}
+ ],
+ "kart": [
+  {"o": "NATO'nun merkezi?", "a": "**Brüksel**"},
+  {"o": "Avrupa İnsan Hakları Mahkemesi nerede?", "a": "**Strazburg**"},
+  {"o": "Türk Devletleri Teşkilatı'nın sekreterya merkezi?", "a": "**İstanbul**"},
+  {"o": "Uluslararası Adalet Divanı nerede?", "a": "**Lahey**"},
+  {"o": "Türkiye OECD'ye ne zaman katıldı?", "a": "**1961** — kurucu üye"}
+ ]},
+{"id": "gun-unesco", "ad": "UNESCO Dünya Mirası Listesi",
+ "hap": [
+  {"b": "Listeye ilk girenler (1985)", "m": "• **İstanbul'un Tarihi Alanları**, **Göreme Millî Parkı ve Kapadokya**, **Divriği Ulu Camii ve Darüşşifası**."},
+  {"b": "Diğer önemli alanlar", "m": "• **Hattuşa** (1986), **Nemrut Dağı** (1987), **Hierapolis-Pamukkale** (1988), **Xanthos-Letoon** (1988), **Safranbolu** (1994), **Truva** (1998).\n• **Selimiye Camii** (2011), **Çatalhöyük** (2012), **Bergama** ve **Bursa-Cumalıkızık** (2014).\n• **Efes** ve **Diyarbakır Surları-Hevsel Bahçeleri** (2015), **Ani** (2016), **Afrodisias** (2017), **Göbeklitepe** (2018), **Arslantepe** (2021), **Gordion** (2023)."}
+ ],
+ "kart": [
+  {"o": "UNESCO listesine giren ilk Türk varlıkları (1985)?", "a": "**İstanbul Tarihi Alanları, Kapadokya, Divriği Ulu Camii**"},
+  {"o": "Göbeklitepe listeye hangi yıl girdi?", "a": "**2018**"},
+  {"o": "Efes listeye hangi yıl girdi?", "a": "**2015**"},
+  {"o": "Selimiye Camii hangi ilde?", "a": "**Edirne** (2011'de listeye girdi)"}
+ ]},
+{"id": "gun-somut-olmayan", "ad": "Somut Olmayan Kültürel Miras",
+ "hap": [
+  {"b": "UNESCO listesindeki öğelerimizden", "m": "• **Meddahlık** ve **Mevlevi Sema Töreni** (2008).\n• **Âşıklık geleneği**, **Karagöz**, **Nevruz** (ortak) (2009).\n• **Kırkpınar Yağlı Güreş Festivali**, **Alevi-Bektaşi ritüeli Semah**, **geleneksel sohbet toplantıları** (2010).\n• **Keşkek geleneği** (2011), **Mesir Macunu Festivali** (2012), **Türk kahvesi kültürü** (2013), **Ebru** (2014).\n• **Nasreddin Hoca fıkra anlatma geleneği** (2022)."}
+ ],
+ "kart": [
+  {"o": "Türk kahvesi kültürü UNESCO listesine hangi yıl girdi?", "a": "**2013**"},
+  {"o": "Kırkpınar Yağlı Güreşleri listeye ne zaman girdi?", "a": "**2010**"},
+  {"o": "Ebru sanatı listeye hangi yıl girdi?", "a": "**2014**"}
+ ]},
+{"id": "gun-bilim", "ad": "Bilim, Teknoloji ve Türkiye",
+ "hap": [
+  {"b": "Uzay ve teknoloji", "m": "• **İlk Türk astronot**: **Alper Gezeravcı** — Ocak 2024'te Uluslararası Uzay İstasyonu'na gitti.\n• **Türksat 6A**: Türkiye'nin **ilk yerli ve millî haberleşme uydusu** (Temmuz 2024'te fırlatıldı).\n• **Akkuyu Nükleer Güç Santrali**: Türkiye'nin ilk nükleer santrali — **Mersin**."},
+  {"b": "Not", "m": "• Güncel bilgiler hızla değişir: sınava yakın dönemde resmî kaynaklardan (ÖSYM duyuruları, bakanlık siteleri) son durumu kontrol et.\n• Bu bölümdeki bilgiler **2026** itibarıyla derlenmiştir."}
+ ],
+ "kart": [
+  {"o": "İlk Türk astronot?", "a": "**Alper Gezeravcı** (2024)"},
+  {"o": "Türkiye'nin ilk nükleer santrali nerede?", "a": "**Akkuyu, Mersin**"},
+  {"o": "İlk yerli ve millî haberleşme uydumuz?", "a": "**Türksat 6A** (2024)"}
+ ]}
+]}

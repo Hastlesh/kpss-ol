@@ -1,0 +1,101 @@
+{"id": "cog", "ad": "Coğrafya", "bolum": "gk", "konular": [
+{"id": "cog-konum", "ad": "Türkiye'nin Coğrafi Konumu",
+ "hap": [
+  {"b": "Matematik konum", "m": "• Türkiye **36°-42° kuzey enlemleri** ile **26°-45° doğu boylamları** arasındadır.\n• Kuzey Yarım Küre'de ve **orta kuşakta** yer alır → dört mevsim belirgindir.\n• Doğu ile batı uçları arasında **19 boylam** fark → yerel saat farkı **76 dakika**.\n• Türkiye **3. saat dilimini** (UTC+3) kullanır."},
+  {"b": "Enlemin etkileri", "m": "• Güneyden kuzeye gidildikçe **sıcaklık azalır**, güneş ışınlarının geliş açısı küçülür.\n• **Gölge boyu** kuzeyde daha uzundur.\n• Kuzey yamaçlar daha az güneş alır (bakı etkisi).\n• **Kalıcı kar sınırı** güneyde daha yüksektir."},
+  {"b": "Özel konum", "m": "• **Asya, Avrupa ve Afrika**'ya yakın; üç tarafı denizlerle çevrili.\n• **Boğazlar** (İstanbul ve Çanakkale) Karadeniz'i Akdeniz'e bağlar.\n• Ortalama yükseltisi yaklaşık **1.130 m**; doğuya gidildikçe yükselti artar.\n• Jeopolitik önemi yüksek; enerji koridoru üzerinde."},
+  {"b": "Sınırlar ve uç noktalar", "m": "• En uzun kara sınırı **Suriye** ile, en kısa **Nahçıvan (Azerbaycan)** ile.\n• En doğu: **Iğdır (Dilucu)**; en batı: **Çanakkale (Gökçeada / Avlaka Burnu)**; en kuzey: **Sinop (İnceburun)**; en güney: **Hatay (Beysun Köyü)**.\n• Komşular: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak, Suriye."}
+ ],
+ "kart": [
+  {"o": "Türkiye hangi enlemler arasında?", "a": "**36°-42° kuzey** enlemleri"},
+  {"o": "Türkiye hangi boylamlar arasında?", "a": "**26°-45° doğu** boylamları"},
+  {"o": "Türkiye'nin doğu ve batı ucu arasındaki yerel saat farkı?", "a": "**76 dakika** (19 boylam × 4 dk)"},
+  {"o": "En uzun kara sınırımız hangi ülkeyle?", "a": "**Suriye**"},
+  {"o": "En kısa kara sınırımız?", "a": "**Nahçıvan (Azerbaycan)**"},
+  {"o": "Türkiye'nin en kuzey noktası?", "a": "**İnceburun (Sinop)**"},
+  {"o": "Türkiye'nin en doğu noktası?", "a": "**Dilucu (Iğdır)**"}
+ ]},
+{"id": "cog-yersekli", "ad": "Yer Şekilleri",
+ "hap": [
+  {"b": "Dağlar", "m": "• **Kıvrım dağları**: Kuzey Anadolu Dağları ve **Toroslar** (Alp-Himalaya kuşağı).\n• **Kırık (horst-graben)**: Ege'de dağlar kıyıya **dik** uzanır → girintili-çıkıntılı kıyı.\n• **Volkanik dağlar**: **Ağrı (5.137 m, en yüksek)**, Süphan, Nemrut, Erciyes, Hasan, Karacadağ."},
+  {"b": "Ovalar ve platolar", "m": "• **Delta ovaları**: Çukurova (Seyhan-Ceyhan), Bafra (Kızılırmak), Çarşamba (Yeşilırmak), Silifke (Göksu).\n• **Tektonik ovalar**: Ege'deki grabenler (Gediz, Büyük ve Küçük Menderes).\n• **Platolar**: Haymana, Cihanbeyli, Obruk (Konya), Uzunyayla, Ardahan, Erzurum-Kars."},
+  {"b": "Dış kuvvetler ve şekiller", "m": "• **Karstik şekiller** (kalkerin erimesi): Pamukkale traverten, mağaralar, obruk, polye, lapya — en yaygın Akdeniz (Toroslar).\n• **Peri bacaları**: Kapadokya (Nevşehir), sel suları + volkanik tüf.\n• **Rüzgâr aşındırması**: kurak İç Anadolu (Karapınar kumulları)."}
+ ],
+ "kart": [
+  {"o": "Türkiye'nin en yüksek dağı?", "a": "**Ağrı Dağı (5.137 m)** — volkanik"},
+  {"o": "Ege'de dağların kıyıya dik uzanmasının sonucu?", "a": "**Girintili-çıkıntılı kıyılar**, denizel etkinin içerilere sokulması"},
+  {"o": "Çukurova hangi akarsuların deltası?", "a": "**Seyhan ve Ceyhan**"},
+  {"o": "Bafra Ovası hangi akarsuyun deltası?", "a": "**Kızılırmak**"},
+  {"o": "Peri bacaları nerede?", "a": "**Kapadokya (Nevşehir)** — volkanik tüf + aşınma"},
+  {"o": "Pamukkale traverten hangi şekillere örnek?", "a": "**Karstik birikim** şekli"}
+ ]},
+{"id": "cog-iklim", "ad": "İklim ve Bitki Örtüsü",
+ "hap": [
+  {"b": "Akdeniz iklimi", "m": "• Yazlar **sıcak ve kurak**, kışlar **ılık ve yağışlı**.\n• Bitki örtüsü: **maki** (tahrip edilince **garig**), kızılçam.\n• Akdeniz, Ege ve Marmara'nın güneyinde görülür."},
+  {"b": "Karadeniz iklimi", "m": "• **Her mevsim yağışlı**; yazlar serin, kışlar ılık.\n• Türkiye'nin **en çok yağış alan** yeri **Rize** çevresi.\n• Bitki örtüsü: **gür ormanlar** (kayın, ladin, gürgen)."},
+  {"b": "Karasal iklim", "m": "• Yazlar sıcak-kurak, kışlar **soğuk ve kar yağışlı**; yıllık sıcaklık farkı fazla.\n• İç Anadolu'da bitki örtüsü **bozkır (step)**; Doğu Anadolu'da **çayır**.\n• Türkiye'nin **en az yağış alan** yeri **Tuz Gölü** çevresi (Konya-Aksaray)."},
+  {"b": "Yağış türleri", "m": "• **Yamaç (orografik)**: nemli hava dağ yamacında yükselir — Doğu Karadeniz, Toroslar.\n• **Konveksiyonel (yükselim)**: ilkbahar-yaz sağanakları — İç Anadolu (**kırkikindi yağmurları**).\n• **Cephe (frontal)**: soğuk ve sıcak hava kütlesinin karşılaşması — kış yağışları, Akdeniz."}
+ ],
+ "kart": [
+  {"o": "Türkiye'nin en çok yağış alan yeri?", "a": "**Rize** çevresi (Doğu Karadeniz)"},
+  {"o": "Türkiye'nin en az yağış alan yeri?", "a": "**Tuz Gölü** çevresi"},
+  {"o": "Maki tahrip edilince ne oluşur?", "a": "**Garig**"},
+  {"o": "İç Anadolu'nun doğal bitki örtüsü?", "a": "**Bozkır (step)**"},
+  {"o": "Kırkikindi yağmurları hangi yağış türü?", "a": "**Konveksiyonel (yükselim)** yağışı"},
+  {"o": "Doğu Karadeniz'deki bol yağışın türü?", "a": "**Orografik (yamaç)** yağışı"}
+ ]},
+{"id": "cog-su", "ad": "Akarsular, Göller ve Kıyılar",
+ "hap": [
+  {"b": "Akarsular", "m": "• **Kızılırmak**: sınırlarımız içinde doğup denize dökülen **en uzun** akarsu (≈1.355 km).\n• **Fırat** ve **Dicle**: Basra Körfezi'ne dökülür; **en fazla hidroelektrik potansiyeli** Fırat'ta (Atatürk, Keban, Karakaya barajları).\n• **Menderes**: Büyük Menderes **menderes** (büklüm) yapmasıyla ünlüdür.\n• **Aras ve Kura**: Hazar Denizi'ne dökülür."},
+  {"b": "Göller", "m": "• **Van Gölü**: Türkiye'nin **en büyük** gölü; **volkanik set** gölü, sodalı.\n• **Tuz Gölü**: tektonik, çok tuzlu; tuz üretimi.\n• **Tektonik göller**: Eğirdir, Beyşehir, Burdur, Acıgöl.\n• **Krater gölü**: Nemrut. **Heyelan set gölü**: Tortum, Sera. **Kıyı set gölü**: Bafa, Köyceğiz."},
+  {"b": "Kıyı tipleri", "m": "• **Boyuna kıyı**: dağlar kıyıya paralel — Karadeniz ve Akdeniz.\n• **Enine kıyı**: dağlar kıyıya dik — Ege.\n• **Ria kıyı**: akarsu vadilerinin sular altında kalması — **İstanbul Boğazı, Haliç**.\n• **Dalmaçya kıyı**: Antalya-Kaş arası küçük bölümler."}
+ ],
+ "kart": [
+  {"o": "Türkiye'nin en büyük gölü?", "a": "**Van Gölü** — volkanik set gölü"},
+  {"o": "Sınırlarımızda doğup denize dökülen en uzun akarsu?", "a": "**Kızılırmak**"},
+  {"o": "Haliç hangi kıyı tipine örnek?", "a": "**Ria** kıyı"},
+  {"o": "Tortum Gölü nasıl oluştu?", "a": "**Heyelan set** gölü"},
+  {"o": "Nemrut Gölü'nün oluşumu?", "a": "**Krater** gölü"},
+  {"o": "Fırat ve Dicle nereye dökülür?", "a": "**Basra Körfezi**"}
+ ]},
+{"id": "cog-nufus", "ad": "Nüfus ve Yerleşme",
+ "hap": [
+  {"b": "Nüfus dağılışı", "m": "• En kalabalık il **İstanbul**; en az nüfuslu il **Bayburt**.\n• Nüfus yoğunluğu en fazla **Marmara**, en az **Doğu Anadolu** bölgesinde (aritmetik yoğunluk).\n• Kıyılar ve sanayi bölgeleri kalabalık; dağlık-kurak yerler seyrek."},
+  {"b": "Nüfus özellikleri", "m": "• Türkiye'de nüfus artış hızı ve doğurganlık **düşme eğiliminde**; nüfus **yaşlanıyor**.\n• **Ortanca yaş** yükseliyor.\n• Göçler genellikle doğudan batıya ve kırdan kente."},
+  {"b": "Yerleşme", "m": "• **Toplu yerleşme**: su kaynağının az olduğu yerler (İç Anadolu).\n• **Dağınık yerleşme**: su kaynağı bol, engebeli (Karadeniz).\n• Kır altı yerleşmeleri: **mezra, oba, yayla, kom, dam, ağıl**."}
+ ],
+ "kart": [
+  {"o": "Nüfus yoğunluğu en fazla bölge?", "a": "**Marmara**"},
+  {"o": "Nüfusu en az olan il?", "a": "**Bayburt**"},
+  {"o": "Karadeniz'de dağınık yerleşmenin nedeni?", "a": "**Su kaynaklarının bolluğu** ve engebeli arazi"},
+  {"o": "Hayvancılıkla ilgili geçici kır yerleşmesi?", "a": "**Yayla, oba, ağıl, kom**"}
+ ]},
+{"id": "cog-ekonomi", "ad": "Tarım, Hayvancılık, Maden ve Enerji",
+ "hap": [
+  {"b": "Tarım ürünleri", "m": "• **Fındık**: Karadeniz (dünyada 1.). **Çay**: Rize, Artvin (nemli iklim, asitli toprak).\n• **Pamuk**: Çukurova, Ege, GAP (Harran).\n• **Zeytin**: Ege, Marmara güneyi, Akdeniz. **Turunçgil**: Akdeniz kıyıları.\n• **Buğday**: en çok İç Anadolu (Konya). **Şeker pancarı**: İç Anadolu.\n• **Tütün**: Ege. **Haşhaş**: Afyon çevresi (izinle)."},
+  {"b": "Hayvancılık", "m": "• **Büyükbaş (mera)**: Doğu Anadolu — Erzurum-Kars yaylaları.\n• **Küçükbaş (koyun)**: İç Anadolu, Doğu Anadolu.\n• **Kıl keçisi**: Toroslar; **Ankara (tiftik) keçisi**: Ankara çevresi.\n• **İpek böcekçiliği**: Bursa çevresi."},
+  {"b": "Madenler", "m": "• **Bor**: dünya rezervinin büyük kısmı Türkiye'de — **Eskişehir, Balıkesir, Kütahya**.\n• **Taşkömürü**: **Zonguldak**. **Linyit**: Afşin-Elbistan (Kahramanmaraş), Soma, Tunçbilek.\n• **Demir**: **Divriği (Sivas)**. **Krom**: Guleman (Elazığ). **Bakır**: Murgul, Ergani."},
+  {"b": "Enerji", "m": "• **Hidroelektrik**: en büyük santral **Atatürk Barajı** (Fırat).\n• **Jeotermal**: **Denizli (Sarayköy-Kızıldere)**, Aydın.\n• **Rüzgâr**: Ege ve Marmara kıyıları (İzmir, Balıkesir, Çanakkale).\n• **Güneş**: güney bölgeler (Konya Karapınar).\n• **Petrol**: Batman ve Adıyaman çevresi."}
+ ],
+ "kart": [
+  {"o": "Taşkömürü nereden çıkarılır?", "a": "**Zonguldak**"},
+  {"o": "Türkiye'nin en büyük demir yatağı?", "a": "**Divriği (Sivas)**"},
+  {"o": "Bor madeni nerelerde?", "a": "**Eskişehir, Balıkesir, Kütahya**"},
+  {"o": "İlk jeotermal santral?", "a": "**Denizli Sarayköy (Kızıldere)**"},
+  {"o": "Türkiye'nin en büyük HES'i?", "a": "**Atatürk Barajı** (Fırat)"},
+  {"o": "Çay tarımı nerede?", "a": "**Rize, Artvin** (Doğu Karadeniz)"},
+  {"o": "Petrol nereden çıkarılır?", "a": "**Batman ve Adıyaman** çevresi"},
+  {"o": "Ankara (tiftik) keçisi nerede yetiştirilir?", "a": "**Ankara** ve çevresi"}
+ ]},
+{"id": "cog-bolgeler", "ad": "Türkiye'nin Bölgeleri",
+ "hap": [
+  {"b": "Yedi coğrafi bölge", "m": "• **Marmara, Ege, Akdeniz, Karadeniz, İç Anadolu, Doğu Anadolu, Güneydoğu Anadolu**.\n• Yüz ölçümü en büyük: **Doğu Anadolu**; en küçük: **Güneydoğu Anadolu**.\n• Bölgeler 1941'de **I. Coğrafya Kongresi**'nde belirlendi."},
+  {"b": "Bölgelerin öne çıkanları", "m": "• **Marmara**: sanayi ve nüfus; ulaşım kavşağı.\n• **Ege**: ihracat ürünleri (zeytin, tütün, incir, üzüm); jeotermal.\n• **Akdeniz**: turizm, turfanda, turunçgil.\n• **Karadeniz**: fındık, çay; heyelan riski.\n• **İç Anadolu**: tahıl; bozkır.\n• **Doğu Anadolu**: büyükbaş hayvancılık, en yüksek ve soğuk.\n• **Güneydoğu**: **GAP**, pamuk, Fırat-Dicle, petrol."}
+ ],
+ "kart": [
+  {"o": "Yüz ölçümü en büyük bölgemiz?", "a": "**Doğu Anadolu**"},
+  {"o": "Yüz ölçümü en küçük bölgemiz?", "a": "**Güneydoğu Anadolu**"},
+  {"o": "Coğrafi bölgeler hangi kongrede belirlendi?", "a": "**I. Coğrafya Kongresi (1941)**"},
+  {"o": "GAP hangi bölgede?", "a": "**Güneydoğu Anadolu** — Fırat ve Dicle"}
+ ]}
+]}

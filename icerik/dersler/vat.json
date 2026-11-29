@@ -1,0 +1,99 @@
+{"id": "vat", "ad": "Vatandaşlık", "bolum": "gk", "konular": [
+{"id": "vat-temel", "ad": "Hukukun Temel Kavramları",
+ "hap": [
+  {"b": "Hukukun kaynakları", "m": "• **Asli (birincil) kaynaklar**: yazılı — Anayasa, kanun, Cumhurbaşkanlığı kararnamesi, yönetmelik; yazısız — **örf ve âdet**.\n• **Yardımcı kaynaklar**: **yargı kararları (içtihat)** ve **bilimsel görüşler (doktrin)**.\n• Normlar hiyerarşisinde en üstte **Anayasa** vardır."},
+  {"b": "Yaptırım türleri", "m": "• **Ceza**: hapis, adli para cezası.\n• **Cebri icra**: borcun zorla yerine getirilmesi.\n• **Tazminat**: zararın giderilmesi (maddi-manevi).\n• **Hükümsüzlük**: yokluk, mutlak butlan, nispi butlan (iptal edilebilirlik).\n• **İptal**: hukuka aykırı idari işlemin ortadan kaldırılması."},
+  {"b": "Ehliyet", "m": "• **Hak ehliyeti**: hak ve borçlara sahip olabilme; **sağ doğmak koşuluyla ana rahmine düşülen andan** başlar, ölümle biter.\n• **Fiil ehliyeti**: kendi işlemleriyle hak ve borç kurabilme; koşulları **ayırt etme gücü, ergin olmak, kısıtlı olmamak**.\n• **Erginlik**: 18 yaş; evlenme ile; **15 yaşını dolduran** küçüğün mahkeme kararıyla."},
+  {"b": "Hukukun dalları", "m": "• **Kamu hukuku**: anayasa, idare, ceza, vergi, devletler genel hukuku.\n• **Özel hukuk**: medeni hukuk, borçlar, ticaret hukuku, devletler özel hukuku.\n• **Karma**: iş hukuku, icra-iflas, sosyal güvenlik."}
+ ],
+ "kart": [
+  {"o": "Hukukun yazısız asli kaynağı?", "a": "**Örf ve âdet**"},
+  {"o": "Hukukun yardımcı kaynakları?", "a": "**Yargı kararları ve bilimsel görüşler**"},
+  {"o": "Hak ehliyeti ne zaman başlar?", "a": "**Sağ doğmak koşuluyla ana rahmine düşülen andan**"},
+  {"o": "Fiil ehliyetinin koşulları?", "a": "**Ayırt etme gücü, ergin olmak, kısıtlı olmamak**"},
+  {"o": "Mahkeme kararıyla ergin olabilmek için yaş?", "a": "**15 yaşını doldurmak** (veli rızası + mahkeme)"},
+  {"o": "Borcun devlet gücüyle zorla ödettirilmesi?", "a": "**Cebri icra**"}
+ ]},
+{"id": "vat-anayasa-tarih", "ad": "Anayasa Tarihi",
+ "hap": [
+  {"b": "Osmanlı dönemi", "m": "• **Sened-i İttifak (1808)**: padişahın yetkisini ilk kez sınırladı.\n• **Tanzimat (1839)** ve **Islahat (1856)** Fermanları: kanun üstünlüğü, eşitlik.\n• **Kanun-i Esasi (1876)**: **ilk anayasa**, ilk meclis (Meclis-i Umumi: Mebusan + Âyan)."},
+  {"b": "1921 ve 1924 Anayasaları", "m": "• **1921 Teşkilat-ı Esasiye**: **güçler birliği**, meclis hükümeti sistemi; **millî egemenlik** ilkesi; temel haklara yer vermedi; **yumuşak** anayasa.\n• **1924 Anayasası**: yasama ve yürütme TBMM'de, yargı bağımsız mahkemelerde; **1937**'de Atatürk ilkeleri, laiklik eklendi."},
+  {"b": "1961 ve 1982 Anayasaları", "m": "• **1961**: **kurucu meclis** hazırladı, halkoyuyla kabul edildi; **kuvvetler ayrılığı**; **Anayasa Mahkemesi** kuruldu; **çift meclis** (Millet Meclisi + Cumhuriyet Senatosu).\n• **1982**: Danışma Meclisi hazırladı, **halkoyuyla** kabul edildi; tek meclis; en kapsamlı değişiklik **2017** referandumu (Cumhurbaşkanlığı hükümet sistemi)."}
+ ],
+ "kart": [
+  {"o": "Türkiye'nin ilk anayasası?", "a": "**Kanun-i Esasi (1876)**"},
+  {"o": "Güçler birliği ilkesini benimseyen anayasa?", "a": "**1921 Teşkilat-ı Esasiye**"},
+  {"o": "Anayasa Mahkemesini kuran anayasa?", "a": "**1961 Anayasası**"},
+  {"o": "Çift meclisli yapıyı getiren Cumhuriyet anayasası?", "a": "**1961** (Millet Meclisi + Cumhuriyet Senatosu)"},
+  {"o": "Cumhurbaşkanlığı hükümet sistemine geçiş referandumu?", "a": "**2017**"}
+ ]},
+{"id": "vat-1982", "ad": "1982 Anayasası: Temel İlkeler ve Haklar",
+ "hap": [
+  {"b": "Değiştirilemez maddeler", "m": "• **1. madde**: Türkiye Devleti bir **Cumhuriyettir**.\n• **2. madde**: Cumhuriyetin nitelikleri (demokratik, laik, sosyal hukuk devleti...).\n• **3. madde**: bütünlük, resmî dil **Türkçe**, bayrak, millî marş **İstiklal Marşı**, başkent **Ankara**.\n• **4. madde**: ilk üç madde **değiştirilemez, değiştirilmesi teklif edilemez**."},
+  {"b": "Temel hak türleri", "m": "• **Kişi hakları (negatif statü)**: yaşam, kişi dokunulmazlığı, konut dokunulmazlığı, din ve vicdan özgürlüğü, düşünce özgürlüğü.\n• **Sosyal ve ekonomik haklar (pozitif statü)**: eğitim, sağlık, çalışma, sosyal güvenlik — devletten hizmet isteme.\n• **Siyasi haklar (aktif statü)**: **seçme-seçilme, siyasi parti kurma, kamu hizmetine girme, dilekçe hakkı**."},
+  {"b": "Sınırlama ve durdurma", "m": "• Hak ve özgürlükler **ancak kanunla** sınırlanabilir; özüne dokunulamaz.\n• Savaş, seferberlik, **olağanüstü hal**de durdurulabilir; ancak **yaşam hakkı** (savaş hukukuna uygun ölümler hariç), **din ve vicdan özgürlüğü**, **suç ve cezaların geriye yürümezliği**, **masumiyet karinesi** dokunulmaz çekirdektir."}
+ ],
+ "kart": [
+  {"o": "Anayasanın değiştirilemez maddeleri?", "a": "**İlk üç madde** (4. madde güvence altına alır)"},
+  {"o": "Seçme-seçilme hakkı hangi hak grubunda?", "a": "**Siyasi haklar (aktif statü)**"},
+  {"o": "Eğitim ve sağlık hakkı hangi grupta?", "a": "**Sosyal ve ekonomik haklar (pozitif statü)**"},
+  {"o": "Temel haklar hangi yolla sınırlanabilir?", "a": "**Ancak kanunla**, özüne dokunulmadan"},
+  {"o": "Dilekçe hakkı hangi grupta?", "a": "**Siyasi haklar**"}
+ ]},
+{"id": "vat-yasama", "ad": "Yasama: TBMM",
+ "hap": [
+  {"b": "TBMM'nin yapısı", "m": "• **600 milletvekili**; seçimler **5 yılda bir** (Cumhurbaşkanı seçimiyle aynı gün).\n• **18 yaşını dolduran** her Türk milletvekili seçilebilir (2017).\n• Seçimlerin yenilenmesine **TBMM üye tamsayısının 3/5'i (360)** veya **Cumhurbaşkanı** karar verebilir."},
+  {"b": "Görev ve yetkiler", "m": "• **Kanun koymak**, değiştirmek, kaldırmak.\n• **Bütçe** ve kesin hesap kanunlarını kabul etmek.\n• **Savaş ilanına karar vermek**, uluslararası antlaşmaları onaylamayı uygun bulmak.\n• **Genel ve özel af** ilanı (üye tamsayısının **3/5**'i)."},
+  {"b": "Denetim yolları", "m": "• **Yazılı soru**, **Meclis araştırması**, **genel görüşme**, **Meclis soruşturması**.\n• 2017 ile **gensoru kaldırıldı**.\n• Kanun teklifi **milletvekillerine** aittir (kanun tasarısı kalktı)."},
+  {"b": "Anayasa değişikliği", "m": "• Teklif: üye tamsayısının en az **1/3'ü (200)**.\n• **3/5 (360)** ile kabul → **halkoylaması** (zorunlu).\n• **2/3 (400)** ile kabul → doğrudan yürürlük; Cumhurbaşkanı isterse halkoyuna sunar."}
+ ],
+ "kart": [
+  {"o": "TBMM kaç üyeden oluşur?", "a": "**600** milletvekili"},
+  {"o": "Milletvekili seçilme yaşı?", "a": "**18**"},
+  {"o": "Anayasa değişikliği teklifi için gereken imza?", "a": "Üye tamsayısının **1/3'ü (200)**"},
+  {"o": "Anayasa değişikliğinin referandumsuz kabulü?", "a": "**2/3 (400)** oy"},
+  {"o": "Genel ve özel af için gereken çoğunluk?", "a": "Üye tamsayısının **3/5'i (360)**"},
+  {"o": "2017 değişikliğiyle kaldırılan denetim yolu?", "a": "**Gensoru**"}
+ ]},
+{"id": "vat-yurutme", "ad": "Yürütme: Cumhurbaşkanı",
+ "hap": [
+  {"b": "Seçilme koşulları", "m": "• **40 yaşını doldurmuş**, **yükseköğrenim yapmış**, milletvekili seçilme yeterliliğine sahip Türk vatandaşı.\n• **Halk tarafından** doğrudan, **5 yıllığına** seçilir; bir kişi **en fazla iki kez** seçilebilir (ikinci döneminde TBMM seçimleri yenilerse bir kez daha aday olabilir).\n• İlk turda **geçerli oyların salt çoğunluğu**; sağlanamazsa ikinci tur."},
+  {"b": "Yetkileri", "m": "• **Cumhurbaşkanı yardımcılarını ve bakanları** atar ve görevden alır.\n• **Cumhurbaşkanlığı kararnamesi** çıkarır (yürütme yetkisine ilişkin konularda).\n• **Bütçe kanun teklifini** TBMM'ye sunar.\n• **Olağanüstü hal** ilan eder (TBMM onayına sunulur).\n• Kanunları **15 gün** içinde yayımlar ya da yeniden görüşülmek üzere geri gönderir."},
+  {"b": "Sorumluluk", "m": "• Cumhurbaşkanı hakkında **soruşturma açılması**: üye tamsayısının **salt çoğunluğu (301)** önerge, **3/5 (360)** karar.\n• **Yüce Divan**'a sevk: **2/3 (400)** gizli oy.\n• Cumhurbaşkanı yardımcıları ve bakanlar **TBMM'ye karşı** soruşturma yoluyla sorumludur."}
+ ],
+ "kart": [
+  {"o": "Cumhurbaşkanı adayı olabilmek için yaş?", "a": "**40** ve yükseköğrenim"},
+  {"o": "Cumhurbaşkanının görev süresi?", "a": "**5 yıl**, en fazla iki kez"},
+  {"o": "Bakanları kim atar?", "a": "**Cumhurbaşkanı**"},
+  {"o": "Cumhurbaşkanının Yüce Divan'a sevki için gereken oy?", "a": "**2/3 (400)**"},
+  {"o": "Kanunu yayımlama süresi?", "a": "**15 gün**"},
+  {"o": "Bütçe kanun teklifini TBMM'ye kim sunar?", "a": "**Cumhurbaşkanı**"}
+ ]},
+{"id": "vat-yargi", "ad": "Yargı",
+ "hap": [
+  {"b": "Yüksek mahkemeler", "m": "• **Anayasa Mahkemesi**: kanunların ve CB kararnamelerinin anayasaya uygunluğu; **bireysel başvuru**; **Yüce Divan** sıfatıyla yargılama.\n• **Yargıtay**: adliye mahkemelerinin son inceleme mercii.\n• **Danıştay**: idari mahkemelerin son inceleme mercii; danışma organı.\n• **Uyuşmazlık Mahkemesi**: adli-idari yargı arasındaki görev uyuşmazlıkları."},
+  {"b": "Anayasa Mahkemesi", "m": "• **15 üye**: **3'ünü TBMM**, **12'sini Cumhurbaşkanı** seçer.\n• Üyeler **12 yıl** için seçilir, bir kez seçilebilir; **65 yaşında** emekli olurlar.\n• Bireysel başvuru **2012**'den beri yapılabilmektedir."},
+  {"b": "Hâkimler ve Savcılar Kurulu (HSK)", "m": "• **13 üye**; başkanı **Adalet Bakanı**, Adalet Bakan Yardımcısı tabii üye.\n• **4** üyeyi Cumhurbaşkanı, **7** üyeyi TBMM seçer.\n• Hâkim ve savcıların atama, nakil, disiplin işlerine bakar.\n• **Mahkemelerin bağımsızlığı** ve **hâkimlik teminatı** anayasal güvencededir."}
+ ],
+ "kart": [
+  {"o": "Anayasa Mahkemesi kaç üyeli?", "a": "**15** (3 TBMM, 12 Cumhurbaşkanı)"},
+  {"o": "AYM üyelerinin görev süresi?", "a": "**12 yıl**"},
+  {"o": "HSK'nın başkanı?", "a": "**Adalet Bakanı**"},
+  {"o": "HSK kaç üyeli?", "a": "**13**"},
+  {"o": "Adli ve idari yargı arasındaki görev uyuşmazlıklarını çözen mahkeme?", "a": "**Uyuşmazlık Mahkemesi**"},
+  {"o": "Bireysel başvuru hangi mahkemeye?", "a": "**Anayasa Mahkemesi** (2012'den beri)"}
+ ]},
+{"id": "vat-idare", "ad": "İdare Hukuku",
+ "hap": [
+  {"b": "Merkezî yönetim", "m": "• **Başkent teşkilatı**: Cumhurbaşkanı, Cumhurbaşkanı yardımcıları, bakanlıklar, kurullar.\n• **Taşra teşkilatı**: **il** (vali) ve **ilçe** (kaymakam).\n• **Vali**: ilde devletin ve Cumhurbaşkanının temsilcisi; Cumhurbaşkanı kararıyla atanır.\n• Bucak artık uygulamada yoktur."},
+  {"b": "Yerinden yönetim", "m": "• **Yer yönünden (mahallî idareler)**: **il özel idaresi, belediye, köy**.\n• **Hizmet yönünden**: **üniversiteler**, TRT, kamu kurumu niteliğindeki **meslek kuruluşları** (barolar, odalar).\n• Merkezî idare yerinden yönetimler üzerinde **idari vesayet** yetkisine sahiptir."},
+  {"b": "Mahallî idareler", "m": "• **Belediye başkanı** halk tarafından **5 yıllığına** seçilir; belediye meclisi ve encümen.\n• **Köy**: muhtar ve ihtiyar heyeti; köy derneği karar organıdır.\n• **İl özel idaresi**: vali (yürütme), il genel meclisi, il encümeni (büyükşehirlerde kaldırıldı)."}
+ ],
+ "kart": [
+  {"o": "Taşra teşkilatının birimleri?", "a": "**İl ve ilçe**"},
+  {"o": "Mahallî idareler?", "a": "**İl özel idaresi, belediye, köy**"},
+  {"o": "Hizmet yönünden yerinden yönetime örnek?", "a": "**Üniversiteler, TRT, barolar**"},
+  {"o": "Merkezî idarenin yerinden yönetim üzerindeki denetimi?", "a": "**İdari vesayet**"},
+  {"o": "Belediye başkanının görev süresi?", "a": "**5 yıl**"}
+ ]}
+]}

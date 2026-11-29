@@ -1,0 +1,98 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.multiplatform")
+    id("org.jetbrains.kotlin.plugin.compose")
+    id("org.jetbrains.kotlin.plugin.serialization")
+    id("org.jetbrains.compose")
+}
+
+kotlin {
+    androidTarget { compilerOptions { jvmTarget.set(JvmTarget.JVM_17) } }
+    // iPhone: derleme yalnız Mac'te (bulut Mac / GitHub Actions macOS) yapılır
+    listOf(iosArm64(), iosSimulatorArm64()).forEach {
+        it.binaries.framework { baseName = "ComposeApp"; isStatic = true }
+    }
+    // Yalnız bilgisayarda ekran görüntüsü almak için (test): ./gradlew :composeApp:ekranlar
+    jvm("masaustu")
+    sourceSets {
+        val masaustuMain by getting {
+            dependencies { implementation(compose.desktop.currentOs) }
+        }
+        commonMain.dependencies {
+            implementation(compose.runtime)
+            implementation(compose.foundation)
+            implementation(compose.material3)
+            implementation(compose.materialIconsExtended)
+            implementation(compose.components.resources)
+            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1")
+            implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
+        }
+        androidMain.dependencies {
+            implementation("androidx.activity:activity-compose:1.10.1")
+            implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+            // Reklam: AdMob (ana sekmelerde alt şerit; tam ekran yalnız deneme sonunda, 10 dk'da bir)
+            implementation("com.google.android.gms:play-services-ads:23.6.0")
+        }
+    }
+}
+
+compose.resources { packageOfResClass = "com.celikgames.kpssol.kaynak" }
+
+// Ekran görüntüsü üretici (masaüstü, başsız): çıktı ekran/ klasörü
+tasks.register<JavaExec>("ekranlar") {
+    val derleme = kotlin.targets.getByName("masaustu").compilations.getByName("main")
+    dependsOn(derleme.compileTaskProvider, "masaustuProcessResources")
+    classpath = files(derleme.output.allOutputs, configurations.getByName("masaustuRuntimeClasspath"))
+    mainClass.set("com.celikgames.kpssol.EkranlarKt")
+    workingDir = rootProject.projectDir
+    args = listOf(project.findProperty("senaryo")?.toString() ?: "hepsi")
+}
+
+// İmza anahtarı yalnız bu bilgisayarda (depoya girmez); yoksa yayın derlemesi imzasız kalır
+val sifreDosya = rootProject.file("imza/imza_sifre.txt")
+val sifre = if (sifreDosya.exists()) sifreDosya.readText().trim() else ""
+
+android {
+    namespace = "com.celikgames.kpssol"
+    compileSdk = 36
+    defaultConfig {
+        applicationId = "com.celikgames.kpssol"
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0"
+        // AdMob "KPSS Ol" uygulaması henüz açılmadı: şimdilik her iki derlemede Google'ın TEST kimlikleri.
+        // Açılınca: REKLAM_TEST=false (release), gerçek uygulama kimliği + birimler aşağıya.
+        buildConfigField("boolean", "REKLAM_TEST", "true")
+        buildConfigField("String", "SERIT_BIRIMI", "\"ca-app-pub-3940256099942544/9214589741\"")
+        buildConfigField("String", "GECIS_BIRIMI", "\"ca-app-pub-3940256099942544/1033173712\"")
+        manifestPlaceholders["admobUygulama"] = "ca-app-pub-3940256099942544~3347511713"
+    }
+    buildFeatures { buildConfig = true }
+    signingConfigs {
+        create("yayin") {
+            storeFile = rootProject.file("imza/imza.jks")
+            storePassword = sifre
+            keyAlias = "kpssol"
+            keyPassword = sifre
+        }
+    }
+    buildTypes {
+        getByName("release") {
+            if (sifre.isNotEmpty()) signingConfig = signingConfigs.getByName("yayin")
+            isMinifyEnabled = true; isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            manifestPlaceholders["uygAd"] = "KPSS Ol"
+        }
+        getByName("debug") {
+            applicationIdSuffix = ".deneme"; versionNameSuffix = "-deneme"; manifestPlaceholders["uygAd"] = "KPSS Ol K"
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    lint { abortOnError = false; checkReleaseBuilds = false }
+}

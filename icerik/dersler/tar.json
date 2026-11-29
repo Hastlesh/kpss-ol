@@ -1,0 +1,139 @@
+{"id": "tar", "ad": "Tarih", "bolum": "gk", "konular": [
+{"id": "tar-islam-oncesi", "ad": "İslamiyet Öncesi Türk Tarihi",
+ "hap": [
+  {"b": "Asya Hun Devleti", "m": "• Bilinen **ilk Türk devleti**; kurucusu **Teoman**, en parlak dönemi **Mete Han**.\n• Mete Han **onlu askerî teşkilatı** kurdu (Türk ordusunun temeli).\n• Çin'le mücadele; Çinliler Hun akınlarına karşı **Çin Seddi**'ni yaptı.\n• **Kavimler Göçü** (375) Avrupa Hunlarıyla başladı."},
+  {"b": "Göktürkler (I. ve II.)", "m": "• **Türk adıyla kurulan ilk devlet**; kurucusu **Bumin Kağan** (552).\n• **Orhun (Göktürk) Yazıtları**: Türk adının geçtiği ve Türkçe yazılmış ilk yazılı belgeler; II. Göktürk döneminde **Kül Tigin, Bilge Kağan ve Tonyukuk** adına dikildi.\n• İlk Türk alfabesi: Göktürk alfabesi (38 harf)."},
+  {"b": "Uygurlar", "m": "• **Yerleşik hayata geçen ilk Türk devleti**; şehirler, tapınaklar kurdular.\n• **Maniheizm** ve Budizm'i benimsediler; et yememe gibi kurallar savaşçı özelliği zayıflattı.\n• **Matbaayı** kullandılar, Uygur alfabesi (18 harf) ile zengin bir edebiyat oluştu."},
+  {"b": "Devlet ve toplum yapısı", "m": "• **Kut** anlayışı: yönetme yetkisi Gök Tanrı'dan verilir.\n• **Kurultay (Toy)**: devlet işlerinin görüşüldüğü meclis.\n• **Töre**: yazısız hukuk kuralları; hükümdar da töreye uyar.\n• Ülke hanedanın ortak malıdır → **ikili teşkilat** (doğu-batı) ve taht kavgaları."},
+  {"b": "Avrupa Hunları ve diğerleri", "m": "• **Attila** döneminde en güçlü hâline ulaştı; Bizans'la **Margus (434)** ve **Anatolius (447)** antlaşmaları yapıldı.\n• **Avarlar**: üzengiyi Avrupa'ya tanıttılar, İstanbul'u kuşatan ilk Türk topluluğu (626).\n• **Hazarlar**: Musevîliği benimseyen Türk devleti."}
+ ],
+ "kart": [
+  {"o": "Türk adıyla kurulan ilk Türk devleti?", "a": "**Göktürkler** (Bumin Kağan, 552)"},
+  {"o": "Yerleşik hayata geçen ilk Türk devleti?", "a": "**Uygurlar**"},
+  {"o": "Onlu askerî teşkilatı kim kurdu?", "a": "**Mete Han** (Asya Hun Devleti)"},
+  {"o": "Orhun Yazıtları kimler adına dikildi?", "a": "**Kül Tigin, Bilge Kağan, Tonyukuk**"},
+  {"o": "Kurultay nedir?", "a": "Devlet işlerinin görüşüldüğü **meclis** (Toy)"},
+  {"o": "Musevîliği benimseyen Türk devleti?", "a": "**Hazarlar**"},
+  {"o": "Kut anlayışı ne demektir?", "a": "Yönetme yetkisinin **Tanrı tarafından** verildiği inancı"},
+  {"o": "Kavimler Göçü hangi yıl başladı?", "a": "**375** — Hunların batıya ilerlemesiyle"}
+ ]},
+{"id": "tar-ilk-musluman", "ad": "İlk Müslüman Türk Devletleri",
+ "hap": [
+  {"b": "Talas Savaşı (751)", "m": "• Abbasiler ile Çin arasında; Karluklar Abbasileri destekledi.\n• Türklerin **İslamiyet'e geçişi hızlandı**.\n• Kâğıt yapımının Çin'den İslam dünyasına yayılmasına aracı oldu."},
+  {"b": "Karahanlılar", "m": "• **İslamiyet'i resmî din olarak kabul eden ilk Türk devleti** (Satuk Buğra Han).\n• **Türkçeyi resmî dil** yaptılar.\n• Eserler: **Kutadgu Bilig** (Yusuf Has Hacib), **Divan-ı Lügati't-Türk** (Kaşgarlı Mahmud), **Atabetü'l-Hakayık** (Edip Ahmet Yükneki)."},
+  {"b": "Gazneliler", "m": "• En parlak dönemi **Gazneli Mahmud**; Hindistan'a 17 sefer → İslamiyet'in Hindistan'da yayılması.\n• **Sultan** unvanını kullanan ilk Türk hükümdarı.\n• **Dandanakan Savaşı (1040)**: Selçuklulara yenildiler."},
+  {"b": "Büyük Selçuklu Devleti", "m": "• Kurucusu **Tuğrul Bey**; Dandanakan (1040) ile kuruldu.\n• **Pasinler (1048)**: Bizans'la ilk savaş.\n• **Malazgirt (1071)**: Alparslan Bizans'ı yendi → **Anadolu'nun kapıları Türklere açıldı**.\n• **Nizamiye Medreseleri** (Vezir Nizamülmülk) ve **Siyasetname**."}
+ ],
+ "kart": [
+  {"o": "İslamiyet'i resmî din olarak kabul eden ilk Türk devleti?", "a": "**Karahanlılar**"},
+  {"o": "Kutadgu Bilig'in yazarı?", "a": "**Yusuf Has Hacib**"},
+  {"o": "Divan-ı Lügati't-Türk'ün yazarı?", "a": "**Kaşgarlı Mahmud**"},
+  {"o": "Anadolu'nun kapılarını Türklere açan savaş?", "a": "**Malazgirt Savaşı (1071)** — Alparslan"},
+  {"o": "Büyük Selçuklu'nun kurulduğu savaş?", "a": "**Dandanakan (1040)**"},
+  {"o": "Nizamiye Medreselerini kim kurdurdu?", "a": "Vezir **Nizamülmülk**"},
+  {"o": "Sultan unvanını kullanan ilk Türk hükümdarı?", "a": "**Gazneli Mahmud**"}
+ ]},
+{"id": "tar-anadolu", "ad": "Türkiye Selçukluları ve Beylikler",
+ "hap": [
+  {"b": "Türkiye Selçuklu Devleti", "m": "• Kurucusu **Kutalmışoğlu Süleyman Şah** (1075); ilk başkent **İznik**, sonra **Konya**.\n• **Miryokefalon (1176)**: II. Kılıç Arslan Bizans'ı yendi → Anadolu'nun **Türk yurdu** olduğu kesinleşti.\n• **Kösedağ (1243)**: Moğollara yenilgi → beylikler dönemi."},
+  {"b": "Ekonomi ve kültür", "m": "• **Kervansaraylar** ve devlet destekli ticaret sigortası.\n• **Ahilik**: esnaf ve sanatkâr teşkilatı (Ahi Evran).\n• Mevlana, Yunus Emre, Hacı Bektaş-ı Veli gibi düşünürler."},
+  {"b": "Anadolu beylikleri", "m": "• **Karamanoğulları**: **Türkçeyi resmî dil ilan etti** (Karamanoğlu Mehmet Bey, 1277).\n• **Çaka Bey**: İzmir'de ilk Türk donanmasını kurdu.\n• **Osmanoğulları**: Bizans sınırında kuruldu, beylikleri birleştirdi."}
+ ],
+ "kart": [
+  {"o": "Anadolu'nun Türk yurdu olduğunu kesinleştiren savaş?", "a": "**Miryokefalon (1176)**"},
+  {"o": "Türkiye Selçuklularını yıkılma sürecine sokan savaş?", "a": "**Kösedağ (1243)** — Moğollar"},
+  {"o": "Türkçeyi resmî dil ilan eden beylik?", "a": "**Karamanoğulları** (1277)"},
+  {"o": "Ahilik teşkilatının kurucusu?", "a": "**Ahi Evran**"},
+  {"o": "İlk Türk donanmasını kim kurdu?", "a": "**Çaka Bey** (İzmir)"}
+ ]},
+{"id": "tar-osm-kurulus", "ad": "Osmanlı: Kuruluş ve Yükselme",
+ "hap": [
+  {"b": "Kuruluş dönemi (1299-1453)", "m": "• **Osman Bey**: Koyunhisar (Bafeus, 1302) Bizans'la ilk savaş.\n• **Orhan Bey**: ilk düzenli ordu (**Yaya ve Müsellem**), ilk Osmanlı parası, **Rumeli'ye geçiş** (Çimpe, 1353).\n• **I. Murat**: **Yeniçeri Ocağı**, **Kosova (1389)**.\n• **Yıldırım Bayezid**: **Ankara Savaşı (1402)** Timur'a yenilgi → **Fetret Devri**."},
+  {"b": "İstanbul'un Fethi (1453)", "m": "• **II. Mehmet (Fatih)**; **Rumeli Hisarı** yapıldı, gemiler karadan Haliç'e indirildi.\n• **Orta Çağ kapandı, Yeni Çağ başladı**.\n• Topların gücü → derebeylik sisteminin zayıflaması."},
+  {"b": "Yükselme dönemi (1453-1579)", "m": "• **Yavuz Sultan Selim**: **Çaldıran (1514)**, **Mercidabık (1516)**, **Ridaniye (1517)** → **halifelik Osmanlıya geçti**.\n• **Kanuni Sultan Süleyman**: **Mohaç (1526)**, **Preveze (1538)** → Akdeniz Türk gölü.\n• **Sokullu Mehmet Paşa** sadrazamlığı sonu (1579) yükselmenin sonu kabul edilir."}
+ ],
+ "kart": [
+  {"o": "Osmanlı'nın Bizans ile ilk savaşı?", "a": "**Koyunhisar (Bafeus) 1302**"},
+  {"o": "Yeniçeri Ocağı hangi padişah döneminde kuruldu?", "a": "**I. Murat**"},
+  {"o": "Fetret Devri'ne yol açan savaş?", "a": "**Ankara Savaşı (1402)** — Timur"},
+  {"o": "Halifeliğin Osmanlıya geçtiği sefer?", "a": "**Mısır Seferi** (Ridaniye 1517) — Yavuz"},
+  {"o": "Akdeniz'i Türk gölü hâline getiren savaş?", "a": "**Preveze Deniz Savaşı (1538)**"},
+  {"o": "Mohaç Meydan Savaşı hangi yıl, kimle?", "a": "**1526**, Macaristan — Kanuni"},
+  {"o": "Osmanlı'da ilk düzenli ordu?", "a": "**Yaya ve Müsellem** (Orhan Bey)"}
+ ]},
+{"id": "tar-osm-kultur", "ad": "Osmanlı Kültür ve Medeniyeti",
+ "hap": [
+  {"b": "Merkez teşkilatı", "m": "• **Divan-ı Hümayun**: devlet işlerinin görüşüldüğü kurul.\n• **Sadrazam**: padişahın mutlak vekili; **Kazasker**: adalet ve eğitim; **Nişancı**: ferman ve tuğra; **Defterdar**: maliye.\n• **Enderun**: saray okulu, devlet adamı yetiştirirdi."},
+  {"b": "Toprak sistemi", "m": "• **Tımar sistemi**: vergi geliri karşılığı **Tımarlı Sipahi** yetiştirilir.\n• **Miri arazi**: mülkiyeti devlete ait toprak.\n• **İltizam**: vergi toplama hakkının açık artırmayla satılması; sonra **Malikâne** (ömür boyu)."},
+  {"b": "Sosyal yapı", "m": "• **Millet sistemi**: halk dinî inanca göre gruplandırıldı.\n• **Lonca**: esnaf teşkilatı (Ahiliğin devamı).\n• **Vakıflar**: cami, medrese, çeşme, imaret gibi sosyal hizmetler."}
+ ],
+ "kart": [
+  {"o": "Osmanlı'da maliye işlerinden sorumlu divan üyesi?", "a": "**Defterdar**"},
+  {"o": "Ferman ve tuğra işleri kimdeydi?", "a": "**Nişancı**"},
+  {"o": "Tımar sisteminin askerî karşılığı?", "a": "**Tımarlı Sipahi**"},
+  {"o": "Vergi toplama hakkının açık artırmayla satılması?", "a": "**İltizam**"},
+  {"o": "Saray okulu?", "a": "**Enderun**"}
+ ]},
+{"id": "tar-osm-son", "ad": "Osmanlı: Duraklamadan Dağılmaya",
+ "hap": [
+  {"b": "17-18. yüzyıl antlaşmaları", "m": "• **Zitvatorok (1606)**: Avusturya ile eşitlik.\n• **Karlofça (1699)**: **ilk büyük toprak kaybı**, duraklamanın sonu.\n• **Pasarofça (1718)**: **Lale Devri** başladı.\n• **Küçük Kaynarca (1774)**: **Kırım'a bağımsızlık**; Rusya'ya Ortodoksları koruma hakkı."},
+  {"b": "Islahatlar", "m": "• **Lale Devri**: ilk matbaa (İbrahim Müteferrika).\n• **III. Selim**: **Nizam-ı Cedit** ordusu, Avrupa'da daimî elçilikler.\n• **II. Mahmut**: **Yeniçeri Ocağı'nın kaldırılması (1826)**, **Sened-i İttifak (1808)**."},
+  {"b": "Tanzimat ve Meşrutiyet", "m": "• **Tanzimat Fermanı (1839)**: can, mal, namus güvencesi; kanun üstünlüğü.\n• **Islahat Fermanı (1856)**: gayrimüslimlere geniş haklar.\n• **I. Meşrutiyet (1876)**: **Kanun-i Esasi** — ilk anayasa, ilk meclis (Meclis-i Mebusan).\n• **II. Meşrutiyet (1908)**."},
+  {"b": "Dağılma (1908-1922)", "m": "• **Trablusgarp (1911)**: Uşi Antlaşması → Libya kaybedildi.\n• **Balkan Savaşları (1912-13)**.\n• **I. Dünya Savaşı**: **Çanakkale** zaferi (1915); **Mondros Ateşkesi (30 Ekim 1918)**."}
+ ],
+ "kart": [
+  {"o": "Osmanlı'nın ilk büyük toprak kaybettiği antlaşma?", "a": "**Karlofça (1699)**"},
+  {"o": "Lale Devri hangi antlaşmayla başladı?", "a": "**Pasarofça (1718)**"},
+  {"o": "Kırım'ın bağımsızlığını kabul eden antlaşma?", "a": "**Küçük Kaynarca (1774)**"},
+  {"o": "Yeniçeri Ocağı ne zaman, kim kaldırdı?", "a": "**1826**, **II. Mahmut** (Vaka-i Hayriye)"},
+  {"o": "İlk Osmanlı anayasası?", "a": "**Kanun-i Esasi (1876)**"},
+  {"o": "Nizam-ı Cedit ordusunu kim kurdu?", "a": "**III. Selim**"},
+  {"o": "Mondros Ateşkes Antlaşması tarihi?", "a": "**30 Ekim 1918**"}
+ ]},
+{"id": "tar-kurtulus", "ad": "Kurtuluş Savaşı",
+ "hap": [
+  {"b": "Hazırlık dönemi", "m": "• **19 Mayıs 1919**: Mustafa Kemal Samsun'a çıktı.\n• **Amasya Genelgesi (22 Haziran 1919)**: \"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır\" → **millî egemenlik** ilk kez.\n• **Erzurum Kongresi**: bölgesel toplanıp millî kararlar aldı; manda ilk kez reddedildi.\n• **Sivas Kongresi**: tüm cemiyetler **Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti** adıyla birleşti."},
+  {"b": "Misak-ı Millî ve TBMM", "m": "• **Misak-ı Millî (28 Ocak 1920)**: son Osmanlı Mebusan Meclisi'nin kabul ettiği millî and.\n• **16 Mart 1920**: İstanbul'un resmen işgali, Meclis-i Mebusan dağıtıldı.\n• **23 Nisan 1920**: **TBMM açıldı**."},
+  {"b": "Cepheler", "m": "• **Doğu Cephesi**: Ermenilere karşı; **Gümrü Antlaşması (1920)** — TBMM'nin ilk askerî ve siyasi başarısı.\n• **Güney Cephesi**: Fransızlara karşı **halk direnişi** (Antep, Maraş, Urfa); **Ankara Antlaşması (1921)**.\n• **Batı Cephesi**: Yunanlara karşı; **I. İnönü**, **II. İnönü**, **Sakarya (1921)**, **Büyük Taarruz (26 Ağustos 1922)**."},
+  {"b": "Barışa giden yol", "m": "• **Mudanya Ateşkesi (11 Ekim 1922)**: İstanbul ve Doğu Trakya savaşmadan alındı.\n• **1 Kasım 1922**: **saltanat kaldırıldı**.\n• **Lozan Barış Antlaşması (24 Temmuz 1923)**: yeni Türk devletinin bağımsızlığı uluslararası alanda tanındı."}
+ ],
+ "kart": [
+  {"o": "Millî egemenliğin ilk kez vurgulandığı belge?", "a": "**Amasya Genelgesi** (22 Haziran 1919)"},
+  {"o": "Tüm cemiyetlerin birleştirildiği kongre?", "a": "**Sivas Kongresi**"},
+  {"o": "TBMM'nin ilk askerî ve siyasi başarısı?", "a": "**Gümrü Antlaşması** (Doğu Cephesi)"},
+  {"o": "Büyük Taarruz başlangıç tarihi?", "a": "**26 Ağustos 1922**"},
+  {"o": "İstanbul'un savaşmadan alındığı antlaşma?", "a": "**Mudanya Ateşkes Antlaşması** (1922)"},
+  {"o": "Saltanatın kaldırılma tarihi?", "a": "**1 Kasım 1922**"},
+  {"o": "Lozan Barış Antlaşması tarihi?", "a": "**24 Temmuz 1923**"},
+  {"o": "Misak-ı Millî'yi kabul eden meclis?", "a": "Son **Osmanlı Mebusan Meclisi** (28 Ocak 1920)"}
+ ]},
+{"id": "tar-inkilap", "ad": "Atatürk İlke ve İnkılapları",
+ "hap": [
+  {"b": "Siyasi alanda", "m": "• **Saltanatın kaldırılması** (1 Kasım 1922).\n• **Cumhuriyetin ilanı** (29 Ekim 1923).\n• **Halifeliğin kaldırılması** (3 Mart 1924).\n• Kadınlara **belediye (1930)** ve **milletvekili (1934)** seçme-seçilme hakkı."},
+  {"b": "Eğitim ve kültür", "m": "• **Tevhid-i Tedrisat Kanunu (3 Mart 1924)**: eğitim-öğretim birliği.\n• **Harf İnkılabı (1 Kasım 1928)**: Latin harfleri.\n• **Millet Mektepleri (1928)**: okuma-yazma seferberliği.\n• **Türk Tarih Kurumu (1931)**, **Türk Dil Kurumu (1932)**."},
+  {"b": "Toplumsal ve hukuk", "m": "• **Şapka Kanunu (1925)**, **tekke-zaviyelerin kapatılması (1925)**.\n• **Türk Medeni Kanunu (17 Şubat 1926)**: kadın-erkek eşitliği, resmî nikâh.\n• **Soyadı Kanunu (1934)**; **ölçü, takvim, saat** düzenlemeleri (1925-1931)."},
+  {"b": "Atatürk ilkeleri", "m": "• **Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik, İnkılapçılık**.\n• **1937**'de anayasaya girdi.\n• **Devletçilik**: özel sektörün yetersiz kaldığı alanlarda devletin ekonomiye girmesi (1929 Dünya Ekonomik Bunalımı sonrası)."}
+ ],
+ "kart": [
+  {"o": "Cumhuriyet'in ilanı?", "a": "**29 Ekim 1923**"},
+  {"o": "Halifeliğin kaldırılması ve Tevhid-i Tedrisat?", "a": "Aynı gün: **3 Mart 1924**"},
+  {"o": "Türk Medeni Kanunu'nun kabulü?", "a": "**17 Şubat 1926**"},
+  {"o": "Kadınlara milletvekili seçme-seçilme hakkı?", "a": "**1934** (belediye seçimleri 1930)"},
+  {"o": "Atatürk ilkeleri anayasaya hangi yıl girdi?", "a": "**1937**"},
+  {"o": "Harf İnkılabı?", "a": "**1 Kasım 1928**"},
+  {"o": "Türk Tarih Kurumu ve Türk Dil Kurumu?", "a": "**1931** ve **1932**"}
+ ]},
+{"id": "tar-cagdas", "ad": "Atatürk Dönemi Dış Politika ve Çağdaş Tarih",
+ "hap": [
+  {"b": "Lozan'dan kalan sorunlar", "m": "• **Musul**: **Ankara Antlaşması (1926)** ile Irak'a bırakıldı.\n• **Boğazlar**: **Montrö Boğazlar Sözleşmesi (1936)** ile tam Türk egemenliği.\n• **Hatay**: 1938'de bağımsız devlet, **1939**'da Türkiye'ye katıldı."},
+  {"b": "Barış politikası", "m": "• \"**Yurtta sulh, cihanda sulh**\".\n• **Milletler Cemiyeti'ne giriş (1932)**.\n• **Balkan Antantı (1934)** ve **Sadabat Paktı (1937)**."},
+  {"b": "İkinci Dünya Savaşı ve sonrası", "m": "• Türkiye savaşa fiilen girmedi; **Şubat 1945**'te Almanya ve Japonya'ya sembolik savaş ilan etti.\n• **Birleşmiş Milletler** kurucu üyesi (1945).\n• **NATO üyeliği (1952)**; Kore Savaşı'na asker gönderildi (1950)."}
+ ],
+ "kart": [
+  {"o": "Boğazlarda tam Türk egemenliğini sağlayan sözleşme?", "a": "**Montrö (1936)**"},
+  {"o": "Hatay Türkiye'ye hangi yıl katıldı?", "a": "**1939**"},
+  {"o": "Türkiye Milletler Cemiyeti'ne hangi yıl girdi?", "a": "**1932**"},
+  {"o": "Türkiye NATO'ya hangi yıl katıldı?", "a": "**1952**"},
+  {"o": "Musul sorununu çözen antlaşma?", "a": "**Ankara Antlaşması (1926)** — Irak'a bırakıldı"}
+ ]}
+]}

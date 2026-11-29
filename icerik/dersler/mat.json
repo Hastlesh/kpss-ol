@@ -1,0 +1,101 @@
+{"id": "mat", "ad": "Matematik", "bolum": "gy", "konular": [
+{"id": "mat-temel", "ad": "Temel Kavramlar", "uretec": "mat-temel",
+ "hap": [
+  {"b": "Sayı kümeleri", "m": "• **Doğal sayılar**: 0, 1, 2, ...\n• **Tam sayılar**: ..., −2, −1, 0, 1, 2, ...\n• **Rasyonel**: a/b biçiminde yazılabilen (b ≠ 0).\n• **Asal sayı**: yalnız 1'e ve kendine bölünen, 1'den büyük sayı: 2, 3, 5, 7, 11... **En küçük asal 2**, tek çift asal 2."},
+  {"b": "Ardışık sayılar", "m": "• Terim sayısı = (son − ilk) / artış + 1\n• Toplam = (ilk + son) × terim sayısı / 2\n• 1'den n'ye kadar toplam: **n(n+1)/2**\n• İlk n tek sayının toplamı: **n²**; ilk n çift sayının toplamı: **n(n+1)**"},
+  {"b": "İşlem önceliği", "m": "• Önce **parantez**, sonra **üs**, sonra **çarpma-bölme** (soldan sağa), en son **toplama-çıkarma**.\n• Basamak: üç basamaklı abc = 100a + 10b + c."}
+ ],
+ "kart": [
+  {"o": "1'den n'ye kadar sayıların toplamı?", "a": "**n(n+1)/2**"},
+  {"o": "İlk n tek sayının toplamı?", "a": "**n²**"},
+  {"o": "En küçük asal sayı?", "a": "**2** (tek çift asal)"},
+  {"o": "Ardışık sayılarda terim sayısı?", "a": "**(son − ilk)/artış + 1**"}
+ ]},
+{"id": "mat-bolme", "ad": "Bölme ve Bölünebilme", "uretec": "mat-bolme",
+ "hap": [
+  {"b": "Bölme", "m": "• **Bölünen = Bölen × Bölüm + Kalan**\n• Kalan her zaman bölenden küçüktür: 0 ≤ kalan < bölen."},
+  {"b": "Bölünebilme kuralları", "m": "• **2**: son basamak çift. **5**: son basamak 0 ya da 5.\n• **3**: rakamlar toplamı 3'ün katı. **9**: rakamlar toplamı 9'un katı.\n• **4**: son iki basamak 4'ün katı. **8**: son üç basamak 8'in katı.\n• **10**: son basamak 0. **11**: sağdan başlayarak +, −, + ... toplamı 11'in katı.\n• **6**: hem 2'ye hem 3'e bölünmeli."}
+ ],
+ "kart": [
+  {"o": "9 ile bölünebilme kuralı?", "a": "**Rakamlar toplamı 9'un katı**"},
+  {"o": "4 ile bölünebilme kuralı?", "a": "**Son iki basamak 4'ün katı**"},
+  {"o": "Bölme eşitliği?", "a": "**Bölünen = Bölen × Bölüm + Kalan**"},
+  {"o": "6 ile bölünebilme?", "a": "**2'ye ve 3'e** birlikte bölünmeli"}
+ ]},
+{"id": "mat-ebob", "ad": "EBOB - EKOK", "uretec": "mat-ebob",
+ "hap": [
+  {"b": "EBOB ve EKOK", "m": "• **EBOB**: sayıların ortak bölenlerinin en büyüğü — **parçalara ayırma, eşit aralıklı dikme** sorularında.\n• **EKOK**: ortak katların en küçüğü — **birlikte tekrar etme, zillerin aynı anda çalması** sorularında.\n• İki sayı için: **a × b = EBOB × EKOK**."}
+ ],
+ "kart": [
+  {"o": "İki sayının çarpımı ile EBOB-EKOK ilişkisi?", "a": "**a·b = EBOB·EKOK**"},
+  {"o": "\"Ne zaman yeniden birlikte?\" soruları?", "a": "**EKOK** ile çözülür"},
+  {"o": "\"En büyük eşit parça\" soruları?", "a": "**EBOB** ile çözülür"}
+ ]},
+{"id": "mat-rasyonel", "ad": "Rasyonel Sayılar", "uretec": "mat-rasyonel",
+ "hap": [
+  {"b": "Kesir işlemleri", "m": "• **Toplama-çıkarma**: paydalar eşitlenir.\n• **Çarpma**: pay paya, payda paydaya.\n• **Bölme**: ikinci kesir ters çevrilip çarpılır.\n• Sadeleştirme: pay ve payda EBOB'larına bölünür."}
+ ],
+ "kart": [
+  {"o": "Kesirlerde bölme nasıl yapılır?", "a": "**İkinci kesir ters çevrilip çarpılır**"},
+  {"o": "Kesirlerde toplama için ilk adım?", "a": "**Paydaları eşitlemek**"}
+ ]},
+{"id": "mat-uslu", "ad": "Üslü Sayılar", "uretec": "mat-uslu",
+ "hap": [
+  {"b": "Üs kuralları", "m": "• aᵐ · aⁿ = **aᵐ⁺ⁿ**   •  aᵐ / aⁿ = **aᵐ⁻ⁿ**\n• (aᵐ)ⁿ = **aᵐˣⁿ**   •  a⁰ = **1** (a ≠ 0)\n• a⁻ⁿ = **1/aⁿ**\n• Negatif sayının **çift** kuvveti pozitif, **tek** kuvveti negatiftir."}
+ ],
+ "kart": [
+  {"o": "aᵐ · aⁿ = ?", "a": "**aᵐ⁺ⁿ**"},
+  {"o": "(aᵐ)ⁿ = ?", "a": "**aᵐ·ⁿ**"},
+  {"o": "a⁰ = ?", "a": "**1** (a ≠ 0)"},
+  {"o": "2⁻³ = ?", "a": "**1/8**"}
+ ]},
+{"id": "mat-koklu", "ad": "Köklü Sayılar", "uretec": "mat-koklu",
+ "hap": [
+  {"b": "Kök kuralları", "m": "• √(a·b) = √a · √b\n• **√(a²·b) = a√b** (kök dışına çıkarma)\n• Toplama yalnız **aynı kök** içindekilerle: 2√3 + 5√3 = 7√3\n• √a² = |a|"}
+ ],
+ "kart": [
+  {"o": "√12 sadeleştir", "a": "**2√3**"},
+  {"o": "3√2 + 5√2 = ?", "a": "**8√2**"},
+  {"o": "√(a·b) = ?", "a": "**√a · √b**"}
+ ]},
+{"id": "mat-oran", "ad": "Oran - Orantı", "uretec": "mat-oran",
+ "hap": [
+  {"b": "Doğru ve ters orantı", "m": "• **Doğru orantı**: biri artınca diğeri aynı oranda artar — a/b = k.\n• **Ters orantı**: biri artınca diğeri azalır — a·b = k (işçi sayısı ile süre).\n• a/b = c/d ise **a·d = b·c** (içler-dışlar çarpımı)."}
+ ],
+ "kart": [
+  {"o": "İşçi sayısı ile işin bitme süresi?", "a": "**Ters orantılı**"},
+  {"o": "a/b = c/d ise?", "a": "**a·d = b·c**"}
+ ]},
+{"id": "mat-yuzde", "ad": "Yüzde, Kâr - Zarar", "uretec": "mat-yuzde",
+ "hap": [
+  {"b": "Yüzde ve kâr-zarar", "m": "• A'nın %x'i = **A·x/100**\n• **Satış = Maliyet × (100 + kâr%) / 100**\n• **Zararlı satış = Maliyet × (100 − zarar%) / 100**\n• Ardışık indirimler **toplanmaz**: %20 + %10 indirim = fiyatın %72'si (%28 indirim)."}
+ ],
+ "kart": [
+  {"o": "%20 kârla satış fiyatı?", "a": "**Maliyet × 120/100**"},
+  {"o": "Önce %20, sonra %10 indirim toplamda?", "a": "**%28** indirim (%72'sine satılır)"}
+ ]},
+{"id": "mat-sayi", "ad": "Sayı Problemleri", "uretec": "mat-sayi",
+ "hap": [{"b": "Kurulum", "m": "• Bilinmeyene **x** de, cümleyi denkleme çevir: \"bir sayının 3 katının 5 fazlası\" → **3x + 5**.\n• İki sayı: toplam T, fark F ise büyük = **(T + F)/2**, küçük = **(T − F)/2**."}],
+ "kart": [{"o": "Toplamı T, farkı F olan iki sayıdan büyüğü?", "a": "**(T + F)/2**"}]},
+{"id": "mat-yas", "ad": "Yaş Problemleri", "uretec": "mat-yas",
+ "hap": [{"b": "Altın kural", "m": "• **İki kişinin yaşları farkı hiç değişmez.**\n• n yıl sonra her biri n yaş büyür; k kişinin yaş toplamı **k·n** artar."}],
+ "kart": [{"o": "Yaş problemlerinde değişmeyen?", "a": "**Yaş farkı**"}]},
+{"id": "mat-isci", "ad": "İşçi - Havuz Problemleri", "uretec": "mat-isci",
+ "hap": [{"b": "Birlikte çalışma", "m": "• Bir işi A, a günde; B, b günde bitiriyorsa birlikte: **1/a + 1/b = 1/t**.\n• İki kişi için kısa yol: **t = a·b/(a + b)**.\n• Havuzu boşaltan musluk işleme **eksi** ile girer."}],
+ "kart": [{"o": "a ve b günde bitirenler birlikte kaç günde?", "a": "**a·b/(a+b)**"}]},
+{"id": "mat-hareket", "ad": "Hareket Problemleri", "uretec": "mat-hareket",
+ "hap": [{"b": "Yol = Hız × Zaman", "m": "• **x = V·t**\n• Karşılıklı hareket: karşılaşma süresi = yol / **(V₁ + V₂)**.\n• Aynı yönde: yakalama süresi = aradaki mesafe / **(V₁ − V₂)**."}],
+ "kart": [{"o": "Karşılıklı hareket eden iki araç ne zaman karşılaşır?", "a": "**Yol / (V₁ + V₂)**"}, {"o": "Aynı yönde yakalama süresi?", "a": "**Mesafe / (V₁ − V₂)**"}]},
+{"id": "mat-kume", "ad": "Kümeler", "uretec": "mat-kume",
+ "hap": [{"b": "Birleşim ve kesişim", "m": "• **s(A ∪ B) = s(A) + s(B) − s(A ∩ B)**\n• n elemanlı kümenin alt küme sayısı **2ⁿ**.\n• Hiçbirini bilmeyenler: toplam − s(A ∪ B)."}],
+ "kart": [{"o": "s(A ∪ B) = ?", "a": "**s(A) + s(B) − s(A ∩ B)**"}, {"o": "n elemanlı kümenin alt küme sayısı?", "a": "**2ⁿ**"}]},
+{"id": "mat-olasilik", "ad": "Permütasyon - Kombinasyon - Olasılık", "uretec": "mat-olasilik",
+ "hap": [{"b": "Sayma", "m": "• **n! = 1·2·...·n**; 0! = 1.\n• Sıralama (sıra önemli): **P(n, r) = n!/(n−r)!**\n• Seçme (sıra önemsiz): **C(n, r) = n!/(r!(n−r)!)**\n• **Olasılık = istenen durum / tüm durumlar** (0 ile 1 arası)."}],
+ "kart": [{"o": "5 kitap rafa kaç şekilde dizilir?", "a": "**5! = 120**"}, {"o": "C(6, 2) = ?", "a": "**15**"}, {"o": "Olasılık formülü?", "a": "**İstenen / Tüm durumlar**"}]},
+{"id": "mat-mantik", "ad": "Sayısal Mantık", "uretec": "mat-mantik",
+ "hap": [{"b": "Örüntüler", "m": "• **Aritmetik dizi**: her adımda aynı sayı eklenir (2, 5, 8, 11...).\n• **Geometrik dizi**: her adımda aynı sayıyla çarpılır (3, 6, 12, 24...).\n• Farkların farkına bak: 1, 2, 4, 7, 11 → farklar 1, 2, 3, 4."}],
+ "kart": [{"o": "2, 5, 8, 11 ... dizisinin kuralı?", "a": "**+3** (aritmetik)"}, {"o": "3, 6, 12, 24 ... sonraki?", "a": "**48** (×2)"}]},
+{"id": "mat-geo", "ad": "Geometri", "uretec": "mat-geo",
+ "hap": [{"b": "Temel bilgiler", "m": "• Üçgende iç açılar toplamı **180°**; dörtgende **360°**.\n• n-genin iç açılar toplamı **(n − 2)·180°**.\n• **Pisagor**: a² + b² = c² (3-4-5, 5-12-13, 8-15-17).\n• Dikdörtgen alanı **a·b**, çevresi **2(a + b)**; üçgen alanı **taban·yükseklik/2**; daire alanı **πr²**, çevresi **2πr**."}],
+ "kart": [{"o": "n-genin iç açılar toplamı?", "a": "**(n − 2)·180°**"}, {"o": "Pisagor bağıntısı?", "a": "**a² + b² = c²**"}, {"o": "Dairenin alanı?", "a": "**πr²**"}, {"o": "Üçgenin alanı?", "a": "**Taban × Yükseklik / 2**"}]}
+]}
