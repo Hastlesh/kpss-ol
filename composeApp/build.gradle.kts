@@ -63,12 +63,12 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
-        // AdMob "KPSS Ol" uygulaması henüz açılmadı: şimdilik her iki derlemede Google'ın TEST kimlikleri.
-        // Açılınca: REKLAM_TEST=false (release), gerçek uygulama kimliği + birimler aşağıya.
-        buildConfigField("boolean", "REKLAM_TEST", "true")
-        buildConfigField("String", "SERIT_BIRIMI", "\"ca-app-pub-3940256099942544/9214589741\"")
-        buildConfigField("String", "GECIS_BIRIMI", "\"ca-app-pub-3940256099942544/1033173712\"")
-        manifestPlaceholders["admobUygulama"] = "ca-app-pub-3940256099942544~3347511713"
+        // AdMob "KPSS Ol" (Android, Celik Games): şerit "Ana ekran serit", geçiş "Deneme sonu gecis".
+        // Deneme (debug) derlemesinde Google'ın TEST birimleri — kendi reklamına tıklamak hesabı kapattırır.
+        buildConfigField("boolean", "REKLAM_TEST", "false")
+        buildConfigField("String", "SERIT_BIRIMI", "\"ca-app-pub-6396011409934303/5930397688\"")
+        buildConfigField("String", "GECIS_BIRIMI", "\"ca-app-pub-6396011409934303/3304234342\"")
+        manifestPlaceholders["admobUygulama"] = "ca-app-pub-6396011409934303~8772183444"
     }
     buildFeatures { buildConfig = true }
     signingConfigs {
@@ -88,6 +88,8 @@ android {
         }
         getByName("debug") {
             applicationIdSuffix = ".deneme"; versionNameSuffix = "-deneme"; manifestPlaceholders["uygAd"] = "KPSS Ol K"
+            buildConfigField("boolean", "REKLAM_TEST", "true")
+            manifestPlaceholders["admobUygulama"] = "ca-app-pub-3940256099942544~3347511713"
         }
     }
     compileOptions {

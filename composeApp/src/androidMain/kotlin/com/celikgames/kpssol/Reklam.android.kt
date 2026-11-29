@@ -18,7 +18,7 @@ import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 import java.lang.ref.WeakReference
 
 /**
- * AdMob. REKLAM_TEST=true iken Google'ın test birimleri (gerçek birimler AdMob'da "KPSS Ol" açılınca yazılacak).
+ * AdMob "KPSS Ol" (~8772183444). Deneme derlemesinde (REKLAM_TEST=true) Google'ın test birimleri, yayında gerçek birimler (build.gradle.kts).
  * Kural: yalnız ana sekmelerde alt şerit; tam ekran reklam yalnız deneme bitince ve en fazla 10 dakikada bir.
  */
 object AdMob {
